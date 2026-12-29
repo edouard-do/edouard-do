@@ -2,7 +2,7 @@
 
 ### A passionate software engineer from Vietnam
 
-- 📫 How to reach me **doquocviet.sept3rd@gmail.com**
+- 📫 How to reach me **edouard.x.do@gmail.com**
 
 - 📄 Know about my experiences **[https://edouard-do.github.io/edouard-do/](https://edouard-do.github.io/edouard-do/)**
 
